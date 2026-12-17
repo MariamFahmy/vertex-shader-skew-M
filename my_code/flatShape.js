@@ -1,7 +1,7 @@
 "use strict";
 
 /**
- *  Displays a wireframe letter 'M' using 10 triangles. It is skewed by the vertex shader in flatShape.html.
+ *  Displays a wireframe letter 'M' using 10 triangles. 
  */
 var gl;
 var points;
