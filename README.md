@@ -1,4 +1,5 @@
 <img width="571" height="539" alt="image" src="https://github.com/user-attachments/assets/ac3fda1e-6452-40e7-a26d-052f3ad6f4c9" />
+
 - Modelled the letter 'M' with 10 triangles
 - Created the following vertex shader to skew the 'M' model:
 
